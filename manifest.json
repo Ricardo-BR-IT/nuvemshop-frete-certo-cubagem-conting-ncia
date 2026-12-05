@@ -1,0 +1,32 @@
+{
+  "slug": "nuvemshop-frete-certo-cubagem-conting-ncia",
+  "name": "Nuvemshop Frete-Certo Cubagem & Contingência",
+  "platform": "nuvemshop",
+  "niche": "Nuvemshop App Store • Logística e Conversão",
+  "pitch_summary": "Automatiza o cálculo de cubagem real para evitar divergências de frete nos Correios/Melhor Envio e aplica contingência automática de transportadora quando o custo de frete excede 15% do valor do pedido, protegendo a margem líquida.",
+  "price_display": "R$ 149,90/mês",
+  "actions": [
+    "sync_sku_dimensions",
+    "calculate_volumetric_weight",
+    "apply_shipping_contingency_rule"
+  ],
+  "sample_payload": {
+    "sku_id": "SKU-9982-B",
+    "actual_weight_kg": 2.5,
+    "package_dimensions_cm": {
+      "l": 30,
+      "w": 20,
+      "h": 15
+    },
+    "max_freight_margin_threshold": 0.15,
+    "fallback_carrier_id": "jadlog_standard",
+    "enable_volumetric_override": true
+  },
+  "scopes": [
+    "read_products",
+    "write_products",
+    "read_orders",
+    "write_shipping"
+  ],
+  "payment_url": "https://buy.stripe.com/dRm6oJ9kd6y6c0sawj9N002"
+}
